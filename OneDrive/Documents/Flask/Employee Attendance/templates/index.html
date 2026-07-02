@@ -1,0 +1,123 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="row align-items-center">
+
+        <!-- Left Content -->
+        <div class="col-md-6">
+            <h1 class="display-5 fw-bold text-primary">
+                Employee Attendance Management System
+            </h1>
+
+            <p class="lead mt-3">
+                Manage employee information and attendance efficiently using
+                Flask and MySQL.
+            </p>
+
+            <hr>
+
+            <p>
+                This system helps you:
+            </p>
+
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">✅ Register Employees</li>
+                <li class="list-group-item">✅ View Employee List</li>
+                <li class="list-group-item">✅ Edit Employee Details</li>
+                <li class="list-group-item">✅ Delete Employees</li>
+                <li class="list-group-item">✅ Mark Daily Attendance</li>
+                <li class="list-group-item">✅ View Attendance Report</li>
+            </ul>
+
+            <div class="mt-4">
+
+                <a href="/register" class="btn btn-primary btn-lg">
+                    Register Employee
+                </a>
+
+                <a href="/employees" class="btn btn-success btn-lg">
+                    View Employees
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Right Content -->
+        <div class="col-md-6 text-center">
+
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/007/486/093/small/portrait-of-happy-redhaired-woman-employee-in-optical-glasses-has-satisfied-expression-works-with-modern-gadgets-waits-for-meeting-with-colleague-prepares-accounting-report-sits-in-own-cabinet-free-photo.jpg"
+                 class="img-fluid"
+                 width="350"
+                 alt="Employee">
+
+        </div>
+
+    </div>
+
+</div>
+
+<hr class="my-5">
+
+<div class="row text-center">
+
+    <div class="col-md-4">
+
+        <div class="card shadow">
+
+            <div class="card-body">
+
+                <h3 class="text-primary">Employees</h3>
+
+                <h2>👨‍💼</h2>
+
+                <p>Manage Employee Details</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="card shadow">
+
+            <div class="card-body">
+
+                <h3 class="text-success">Attendance</h3>
+
+                <h2>📅</h2>
+
+                <p>Daily Attendance Tracking</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="col-md-4">
+
+        <div class="card shadow">
+
+            <div class="card-body">
+
+                <h3 class="text-danger">Reports</h3>
+
+                <h2>📊</h2>
+
+                <p>Attendance Reports</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

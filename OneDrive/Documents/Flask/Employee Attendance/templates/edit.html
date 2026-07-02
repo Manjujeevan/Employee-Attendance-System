@@ -1,0 +1,103 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-8">
+
+            <div class="card shadow">
+
+                <div class="card-header bg-warning">
+                    <h3 class="text-center text-dark">
+                        Edit Employee
+                    </h3>
+                </div>
+
+                <div class="card-body">
+
+                    <form action="/update/{{ employee[0] }}" method="POST">
+
+                        <!-- Employee Name -->
+                        <div class="mb-3">
+                            <label class="form-label">Employee Name</label>
+                            <input
+                                type="text"
+                                name="name"
+                                class="form-control"
+                                value="{{ employee[1] }}"
+                                required>
+                        </div>
+
+                        <!-- Department -->
+                        <div class="mb-3">
+                            <label class="form-label">Department</label>
+                            <input
+                                type="text"
+                                name="department"
+                                class="form-control"
+                                value="{{ employee[2] }}"
+                                required>
+                        </div>
+
+                        <!-- Designation -->
+                        <div class="mb-3">
+                            <label class="form-label">Designation</label>
+                            <input
+                                type="text"
+                                name="designation"
+                                class="form-control"
+                                value="{{ employee[3] }}"
+                                required>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input
+                                type="email"
+                                name="email"
+                                class="form-control"
+                                value="{{ employee[4] }}"
+                                required>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="mb-3">
+                            <label class="form-label">Phone</label>
+                            <input
+                                type="text"
+                                name="phone"
+                                class="form-control"
+                                value="{{ employee[5] }}"
+                                maxlength="10"
+                                required>
+                        </div>
+
+                        <div class="text-center">
+
+                            <button type="submit" class="btn btn-success">
+                                Update Employee
+                            </button>
+
+                            <a href="/employees" class="btn btn-secondary">
+                                Cancel
+                            </a>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
