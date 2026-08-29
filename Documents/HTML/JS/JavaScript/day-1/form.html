@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Form Events</title>
+</head>
+<body>
+
+    <form id="myForm">
+        <input type="text" id="name" placeholder="Enter name">
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="message"></p>
+    <script>
+        document.getElementById("myForm").addEventListener("submit", (event) => {
+            event.preventDefault(); // Prevent page reload
+
+            let name = document.getElementById("name").value;
+
+            document.getElementById("message").textContent = "Hello, " + name + "!";
+        });
+    </script>
+    
+
+</body>
+</html>
